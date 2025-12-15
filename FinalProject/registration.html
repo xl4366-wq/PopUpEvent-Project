@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up | Popup Events</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="site-header-inner">
+        <div class="site-logo">Popup Events</div>
+        <nav class="site-nav">
+            <a href="home.html">Home</a>
+            <a href="events.html">Events</a>
+            <a href="contact.php">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main class="auth-container">
+    <div class="auth-card">
+        <h1 class="auth-title">Create an Account</h1>
+        <p class="auth-subtitle">Please fill out all of the fields to register.</p>
+
+        <form action="register.php" method="post" class="auth-form">
+            <label for="reg-user" class="auth-label">Username</label>
+            <input type="text" id="reg-user" name="user" class="auth-input" placeholder="Choose a username">
+
+            <label for="reg-password" class="auth-label">Password</label>
+            <input type="password" id="reg-password" name="password" class="auth-input" placeholder="Create a password">
+
+            <div class="auth-actions">
+                <input type="submit" value="Register" class="auth-button primary">
+                <input type="reset" value="Reset" class="auth-button secondary">
+            </div>
+        </form>
+
+        <p class="auth-switch">
+            Already have an account?
+            <a href="login.html">Log in here</a>
+        </p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="site-footer-inner">
+        <p>&copy; 2025 Popup Events. All rights reserved.</p>
+    </div>
+</footer>
+
+</body>
+</html>

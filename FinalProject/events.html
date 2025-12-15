@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Events</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top_bar">
+  <button class="menu_btn" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="page_title">Events</div>
+
+  <div class="login_area">
+    <a href="login.html" class="login_btn">Log In</a>
+    <a href="registration.html" class="signup_btn">Sign Up</a>
+  </div>
+
+  <nav class="nav_menu" id="menuPanel">
+    <a href="home.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="contact.php">Contact</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<div class="events_page">
+  <div class="events_toolbar">
+    <span class="events_label">Filter:</span>
+    <select id="event_filter" class="event_filter_select">
+      <option value="all">All events</option>
+      <option value="now">Events now</option>
+      <option value="upcoming">Upcoming events</option>
+      <option value="past">Past events</option>
+      <option value="marked">Marked events</option>
+    </select>
+    <form action="search.php" method="get" class="events_search_form">
+      <input type="text" name="q" placeholder="Search events..." />
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <div id="events_container" class="events_grid"></div>
+</div>
+
+<button id="addEventBtn" class="add_event_btn"></button>
+
+<div id="addEventPanel" class="event_modal hidden">
+  <div class="event_modal_content">
+    <h2>Create Event</h2>
+
+    <form id="addEventForm">
+      <label>Event name</label>
+      <input type="text" id="event_name" required>
+
+      <label>Event time (e.g. Dec 10, 2025, 7–9 PM)</label>
+      <input type="text" id="event_time" placeholder="Dec 10, 2025, 7–9 PM" required>
+
+      <label>Category</label>
+      <select id="event_type" required>
+        <option value="now">Now</option>
+        <option value="upcoming">Upcoming</option>
+        <option value="past">Past</option>
+      </select>
+
+      <label>Location</label>
+      <input type="text" id="event_location" placeholder="e.g. New York, NY" required>
+
+      <label>Price (USD)</label>
+      <input type="number" id="event_price" min="0" step="0.01" placeholder="e.g. 15">
+
+
+      <label>Image URL (optional)</label>
+      <input type="text" id="event_image">
+
+      <label>Description</label>
+      <textarea id="new_event_description" required></textarea>
+
+      <div class="event_modal_buttons">
+        <button type="submit">Add</button>
+        <button type="button" id="cancelAddEvent">Cancel</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>

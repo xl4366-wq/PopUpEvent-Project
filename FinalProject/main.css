@@ -1,0 +1,256 @@
+/* ====== Layout & Global for Auth Pages ====== */
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #f5f5f8;
+    color: #222;
+}
+
+/* ----- Header ----- */
+
+.site-header {
+    background: #141414;
+    color: #ffffff;
+    padding: 12px 24px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.site-header-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.site-logo {
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+}
+
+.site-nav a {
+    margin-left: 18px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    color: #f2f2f2;
+    position: relative;
+}
+
+.site-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background: #ff7b3a;
+    transition: width 0.2s ease;
+}
+
+.site-nav a:hover::after {
+    width: 100%;
+}
+
+/* ----- Footer ----- */
+
+.site-footer {
+    background: #141414;
+    color: #aaaaaa;
+    padding: 16px 24px;
+    margin-top: 40px;
+}
+
+.site-footer-inner {
+    max-width: 960px;
+    margin: 0 auto;
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+/* ----- Auth (Login / Registration) Container ----- */
+
+.auth-container {
+    min-height: calc(100vh - 120px); /* roughly header + footer */
+    padding: 40px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 32px 28px 28px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.auth-title {
+    margin: 0 0 8px;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.auth-subtitle {
+    margin: 0 0 20px;
+    font-size: 0.95rem;
+    color: #666666;
+}
+
+/* ----- Form Elements ----- */
+
+.auth-form {
+    margin-top: 8px;
+}
+
+.auth-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #444444;
+}
+
+.auth-input {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+    border: 1px solid #d0d0d5;
+    font-size: 0.95rem;
+    box-sizing: border-box;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-input:focus {
+    outline: none;
+    border-color: #ff7b3a;
+    box-shadow: 0 0 0 2px rgba(255, 123, 58, 0.25);
+}
+
+/* ----- Buttons ----- */
+
+.auth-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+.auth-button {
+    flex: 1;
+    border-radius: 999px;
+    border: none;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+}
+
+.auth-button.primary {
+    background: #ff7b3a;
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(255, 123, 58, 0.35);
+}
+
+.auth-button.primary:hover {
+    background: #ff6a1e;
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(255, 123, 58, 0.45);
+}
+
+.auth-button.secondary {
+    background: #e6e6eb;
+    color: #333333;
+    box-shadow: none;
+}
+
+.auth-button.secondary:hover {
+    background: #d5d5dd;
+}
+
+/* ----- Switch text ----- */
+
+.auth-switch {
+    margin-top: 16px;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #555555;
+}
+
+.auth-switch a {
+    color: #ff7b3a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Login / Registration result pages ===== */
+
+/* Full-page layout for PHP login / registration results */
+body.login-page,
+body.registration-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #05070d;
+  color: #f5f5f5;
+}
+
+body.login-page > p,
+body.registration-page > p {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 16px 18px;
+  text-align: center;
+}
+
+/* Wrapper that holds the navigation links */
+.result_links {
+  text-align: center;
+}
+
+.result_link_btn {
+  display: inline-block;
+  margin: 4px 6px;
+  padding: 9px 18px;
+  border-radius: 6px;
+  background: #ff7b3a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 6px 16px rgba(255, 123, 58, 0.35);
+  transition: background 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.result_link_btn:hover {
+  background: #ff6a1e;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(255, 123, 58, 0.45);
+}
+
+.result_link_sub {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #bbbbbb;
+}
+
+.result_link_sub a {
+  color: #ffb58a;
+  text-decoration: none;
+}
+
+.result_link_sub a:hover {
+  text-decoration: underline;
+}

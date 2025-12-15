@@ -1,0 +1,657 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #05070d;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.top_bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  z-index: 1000;
+}
+
+.menu_btn {
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+}
+
+.menu_btn span {
+  display: block;
+  height: 3px;
+  background: white;
+  border-radius: 3px;
+}
+
+.page_title {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.login_area {
+  display: flex;
+  gap: 10px;
+}
+
+.login_btn {
+  color: white;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 4px 10px;
+  border: 1px solid white;
+  border-radius: 6px;
+}
+
+.signup_btn {
+  color: black;
+  background: white;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 4px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.nav_menu {
+  position: absolute;
+  top: 60px;
+  left: 10px;
+  background: #111;
+  padding: 10px 0;
+  border-radius: 10px;
+  width: 140px;
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav_menu a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 14px;
+  font-size: 14px;
+}
+
+.menu_open {
+  display: flex;
+}
+
+.home_banner {
+  width: 100%;
+  height: 60vh;
+  margin-top: 120px;
+  background-image: url("images/bg.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: black;
+}
+
+.contact_section {
+  margin-top: 100px;
+  padding: 20px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.contact_section h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.contact_section p {
+  font-size: 16px;
+  opacity: 0.8;
+  margin-bottom: 30px;
+}
+
+.form_container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+  color: white;
+}
+
+.form_container label {
+  font-size: 15px;
+}
+
+.form_container input,
+.form_container textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
+
+.form_container textarea {
+  height: 120px;
+  resize: none;
+}
+
+.submit_button {
+  margin-top: 10px;
+  padding: 12px;
+  background: white;
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.submit_button:hover {
+  background: #ddd;
+}
+
+.events_page {
+  margin-top: 90px;
+  padding: 20px;
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.events_toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 8px;
+}
+
+.events_label {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.event_filter_select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+.events_grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center; 
+}
+
+.event_card {
+  background: #111;
+  border-radius: 10px;
+  padding: 10px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 300px; 
+}
+
+.event_image {
+  width: 100%;
+  height: 150px;
+  border-radius: 8px;
+  background-color: #222;
+  background-size: cover;
+  background-position: center;
+}
+
+.event_header_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.event_title {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.event_title:hover {
+  text-decoration: underline;
+}
+
+.star_btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #777;
+}
+
+.star_active {
+  color: #ffd95c;
+}
+
+.event_time {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.event_description {
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.add_event_btn {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-size: 30px;
+  line-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease;
+}
+
+.event_modal {
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.event_modal.hidden {
+  display: none;
+}
+
+
+.event_modal_content {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 420px;
+}
+
+.event_modal_content h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.event_modal_content label {
+  font-size: 14px;
+}
+
+.event_modal_content input,
+.event_modal_content textarea,
+.event_modal_content select {
+  width: 100%;
+  margin-top: 4px;
+  margin-bottom: 12px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+.event_modal_content textarea {
+  height: 80px;
+  resize: none;
+}
+
+.event_modal_buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.event_modal_buttons button {
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.event_modal_buttons button:first-child {
+  background: white;
+  color: black;
+  font-weight: bold;
+}
+
+.event_modal_buttons button:last-child {
+  background: #333;
+  color: white;
+}
+
+.event_detail_page {
+  margin-top: 100px;
+  padding: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.event_detail_image {
+  width: 100%;
+  padding-top: 50%;     
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+.event_detail_name {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.event_detail_time {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 16px;
+}
+
+.event_detail_desc {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.back_btn_bottom {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  background: white;
+  color: black;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  transition: transform 0.15s ease;
+}
+
+.add_event_btn:hover {
+  transform: scale(1.08);
+}
+
+.back_btn_bottom:hover {
+  transform: scale(1.08);
+}
+
+.home_intro {
+  max-width: 800px;
+  margin: 30px auto 60px auto;
+  padding: 0 20px;
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  opacity: 0.85;
+}
+
+/* =======================
+     Cart Page Styling
+   ======================= */
+
+.cart_page {
+  margin-top: 90px;
+  padding: 20px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Page title + intro text */
+.cart_page h1 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 28px;
+}
+
+.cart_intro {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+/* Main cart form container */
+.cart_form {
+  background: #0b0d15;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Box that holds cart items (inserted by JS) */
+.cart_items_box {
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 16px;
+  background: #05070d;
+  min-height: 80px;
+  font-size: 14px;
+}
+
+/* Each item row inside the cart */
+.cart_item_row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #222;
+}
+
+.cart_item_row:last-child {
+  border-bottom: none;
+}
+
+/* Item title and small metadata text */
+.cart_item_title {
+  margin: 0 0 4px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.cart_item_meta {
+  margin: 0;
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* Remove-item button */
+.cart_remove_btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 13px;
+  background: #2a2a2a;
+  color: #f5f5f5;
+  white-space: nowrap;
+}
+
+.cart_remove_btn:hover {
+  background: #444;
+}
+
+/* Totals (ticket count + estimated price) */
+.cart_totals_row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  margin: 10px 0 20px;
+  background: #111;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.cart_totals_row p {
+  margin: 0;
+}
+
+/* Text inputs (name, email, ZIP, card number) */
+.cart_form input[type="text"],
+.cart_form input[type="email"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #555;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+/* Section titles + label styling */
+.cart_form h2 {
+  margin: 10px 0 4px;
+  font-size: 20px;
+}
+
+.cart_form label {
+  font-size: 14px;
+  margin-top: 6px;
+  margin-bottom: 4px;
+}
+
+/* Payment section (radio buttons) */
+.payment_section {
+  margin-top: 8px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  padding: 12px 16px;
+  background: #05070d;
+}
+
+.payment_section legend {
+  padding: 0 6px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.payment_section label {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Credit card info box */
+.card_info_box {
+  margin-top: 4px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #05070d;
+  border: 1px dashed #444;
+}
+
+.card_info_note {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+/* Submit button should stretch across full form width */
+.cart_form .submit_button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .cart_totals_row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart_item_row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart_remove_btn {
+    align-self: flex-end;
+  }
+}
+
+.events_search_form {
+  display: flex;
+  gap: 8px;
+}
+
+.events_search_form input {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #111;
+  color: white;
+  font-size: 14px;
+}
+
+.events_search_form button {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: white;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 14px;
+}
+

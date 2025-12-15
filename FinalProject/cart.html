@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cart</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top_bar">
+  <button class="menu_btn" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="page_title">Cart</div>
+
+  <div class="login_area">
+    <a href="login.html" class="login_btn">Log In</a>
+    <a href="registration.html" class="signup_btn">Sign Up</a>
+  </div>
+
+  <nav class="nav_menu" id="menuPanel">
+    <a href="home.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="contact.php">Contact</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<div class="cart_page">
+  <h1>Your Event Cart</h1>
+  <p class="cart_intro">
+    Review your tickets below and fill out the form to submit your reservation.
+  </p>
+
+  <form id="cartForm" class="cart_form" action="cart.php" method="post">
+
+    <div id="cartItems" class="cart_items_box"></div>
+
+    <div class="cart_totals_row">
+      <p><strong>Total tickets:</strong> <span id="cartTotalTickets">0</span></p>
+      <p><strong>Estimated total:</strong> $<span id="cartTotalPrice">0.00</span></p>
+    </div>
+
+    <input type="hidden" id="totalTickets" name="totalTickets" value="0">
+    <input type="hidden" id="totalPrice" name="totalPrice" value="0.00">
+    <input type="hidden" id="cartData" name="cartData" value="[]">
+
+    <h2>Checkout Details</h2>
+
+    <label for="customerName">Name</label>
+    <input type="text" id="customerName" name="customerName">
+
+    <label for="customerEmail">Email</label>
+    <input type="text" id="customerEmail" name="customerEmail">
+
+    <fieldset class="payment_section">
+      <legend>Payment option</legend>
+
+      <label>
+        <input type="radio" name="payment" value="card">
+        Pay now with credit card
+      </label>
+
+      <label>
+        <input type="radio" name="payment" value="door">
+        Reserve now, pay at the door
+      </label>
+    </fieldset>
+
+    <div class="card_info_box">
+      <p class="card_info_note">
+        If you choose "Pay now with credit card", fill in the card fields below.
+      </p>
+
+      <label for="cardNumber">Card number</label>
+      <input type="text" id="cardNumber" name="cardNumber" maxlength="16">
+
+      <label for="zip">Billing ZIP code</label>
+      <input type="text" id="zip" name="zip" maxlength="5">
+    </div>
+
+    <button type="submit" class="submit_button">Submit reservation</button>
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

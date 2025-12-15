@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Event Detail</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top_bar">
+  <button class="menu_btn" id="menuToggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+
+  <div class="page_title">Event</div>
+
+  <div class="login_area">
+    <a href="login.html" class="login_btn">Log In</a>
+    <a href="registration.html" class="signup_btn">Sign Up</a>
+  </div>
+
+  <nav class="nav_menu" id="menuPanel">
+    <a href="home.html">Home</a>
+    <a href="events.html">Events</a>
+    <a href="contact.php">Contact</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<div class="event_detail_page">
+  <div id="detailImage" class="event_detail_image"></div>
+
+  <h1 id="detailName" class="event_detail_name"></h1>
+
+  <p id="detailTime" class="event_detail_time"></p>
+
+  <p id="detailDesc" class="event_detail_desc"></p>
+</div>
+
+<button class="back_btn_bottom" onclick="window.location.href='events.html'">
+  ←
+</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
